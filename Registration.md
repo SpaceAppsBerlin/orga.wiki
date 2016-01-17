@@ -14,7 +14,7 @@ A> c-base hosted a lot of hackathons and innovation events
 
 Q> Who do you intend to work with? How will you build your organizing team?
 
-A> So far @letty joined the organizing effort and ri0t offered his help as c-base key-member.
+A> So far @letty joined the organizing effort and @ri0t offered his help as c-base key-member.
 
 Q> Describe your connections with the local developer/technologist/hardware/design communities
 
