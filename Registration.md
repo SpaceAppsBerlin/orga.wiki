@@ -1,3 +1,5 @@
+This is the preparation on how we want to fill out https://2015.spaceappschallenge.org/2016-registration/
+
 Q> Where would you like to host the International Space Apps Challenge? (City, State and Country) *
 
 A> c-base spacestation, Berlin Germany Earth Milkiway ( https://en.wikipedia.org/wiki/C-base )
