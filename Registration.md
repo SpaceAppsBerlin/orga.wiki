@@ -8,7 +8,7 @@ Q> Tell us about your prior Space Apps hosting experience (where? when? and how 
 
 (NOTE: In 2015 a number of Space Apps organizers collaborated with others to host multiple coordinated events across a country or region. If you are a past host and are planning to host multiple events in 2016 as part of a coordinated regional effort, please tell us about your plans for collaboration here. Please keep in mind that each city lead must submit an independent application, even if you will be working together.)
 
-A> We did not yet host spaceapps and as far as we know Berlin did not yet participate 
+A> We did not yet host spaceapps and as far as we know Berlin did not yet participate - also a google-search for berlin and spaceappschallenge only surfaces planning for our event and no potential collaborator.
 
 Q> What experience do you have leading hackathons or innovation events?
 
@@ -24,4 +24,4 @@ A> c-base is as one of the first hackerspaces ever deeply embedded in the local 
 
 Q> Local events raise their own resources. Describe your connections with potential sponsors.
 
-A> We do not need sponsors to pull of the event - but when speaking to the circle we heard of some options we might try to perhaps have some optional pizza/drinks and support the c-base 
+A> We do not need sponsors to run the event - but when speaking to the circle we heard of some options we might try to perhaps have some optional pizza/drinks/stickers and support the c-base 
