@@ -11,7 +11,7 @@ A> We did not yet host Spaceapps and as far as we know Berlin did not yet partic
 #### What experience do you have leading hackathons or innovation events?
 
 c-base hosts a lot of hackathons and innovation events ( this was the c-base when curiosity has landed: https://www.flickr.com/photos/bergie/7725260134 - here an article from a big german newspaper about it: http://www.fr-online.de/raumfahrt/curiosity-mars-spannung-vor-der-marslandung,1473248,16791118.html )
-We have the Android Stammtisch ( https://plus.google.com/102464661817600154044 ), Berlin Hack And Tell ( http://www.meetup.com/de-DE/berlin-hack-and-tell ) and other events every month and a lot of irregular events
+We have the Android Stammtisch ( https://plus.google.com/102464661817600154044 ), Berlin Hack And Tell ( http://www.meetup.com/de-DE/berlin-hack-and-tell ) and other events every month and a lot of irregular events - just google for c-base and hackathon and you will find a lot
 
 #### Who do you intend to work with? How will you build your organizing team?
 
