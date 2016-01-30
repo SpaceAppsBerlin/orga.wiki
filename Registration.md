@@ -2,36 +2,16 @@ This is the preparation on how we want to fill out https://2015.spaceappschallen
 
 #### Where would you like to host the International Space Apps Challenge? (City, State and Country) *
 
-c-base spacestation, Berlin Germany Earth Milkiway ( https://en.wikipedia.org/wiki/C-base )		+c-base e.V.
-
+A> c-base spacestation, Berlin Germany Earth Milkiway ( https://en.wikipedia.org/wiki/C-base )
 
 #### Tell us about your prior Space Apps hosting experience (where? when? and how did it go?) and what you have planned for this year!
 
-We don't have any prior experiences hosting a Space App challenge.
-A> We did not yet host spaceapps and as far as we know Berlin did not yet participate - also a google-search for berlin and spaceappschallenge only surfaces planning for our event and no potential collaborator.
+A> We did not yet host Spaceapps and as far as we know Berlin did not yet participate - also a google-search for Berlin and spaceappschallenge only surfaces planning for our event and no potential collaborator.
 
 #### What experience do you have leading hackathons or innovation events?
 
-We are hosting hackerthons all the time.
-As one of the oldest hackserspaces in the world c-base has loots of expierences givening hackertons.  
-
-Our spacestation host regular meetups e.q. 
-
-
-Photos Vortrag curiosity landing
-https://www.flickr.com/photos/bergie/7725260134
-
-Artikel Frankfuhrter Rundschau
-http://www.fr-online.de/raumfahrt/curiosity-mars-spannung-vor-der-marslandung,1473248,16791118.html
-
-GDG Berlin Android
-https://plus.google.com/102464661817600154044
-
-Ingress Table
-http://bergie.iki.fi/blog/ingress-table/
-
-Wiki-Entry
-https://en.wikipedia.org/wiki/C-base
+c-base hosts a lot of hackathons and innovation events ( this was the c-base when curiosity has landed: https://www.flickr.com/photos/bergie/7725260134 - here an article from a big german newspaper about it: http://www.fr-online.de/raumfahrt/curiosity-mars-spannung-vor-der-marslandung,1473248,16791118.html )
+We have the Android Stammtisch ( https://plus.google.com/102464661817600154044 ), Berlin Hack And Tell ( http://www.meetup.com/de-DE/berlin-hack-and-tell ) and other events every month and a lot of irregular events
 
 #### Who do you intend to work with? How will you build your organizing team?
 
