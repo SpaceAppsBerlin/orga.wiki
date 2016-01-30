@@ -1,6 +1,6 @@
 This is the preparation on how we want to fill out https://2015.spaceappschallenge.org/2016-registration/
 
-## Where would you like to host the International Space Apps Challenge? (City, State and Country) *
+### Where would you like to host the International Space Apps Challenge? (City, State and Country) *
 
 c-base e.V.
 Rungestrasse 20
