@@ -1,6 +1,6 @@
 This is the preparation on how we want to fill out https://2015.spaceappschallenge.org/2016-registration/
 
-### Where would you like to host the International Space Apps Challenge? (City, State and Country) *
+#### Where would you like to host the International Space Apps Challenge? (City, State and Country) *
 
 c-base e.V.
 Rungestrasse 20
@@ -15,7 +15,7 @@ We don't have any prior experiences hosting a Space App challenge.
 
 A> We did not yet host spaceapps and as far as we know Berlin did not yet participate - also a google-search for berlin and spaceappschallenge only surfaces planning for our event and no potential collaborator.
 
-## What experience do you have leading hackathons or innovation events?
+#### What experience do you have leading hackathons or innovation events?
 
 We are hosting hackerthons all the time.
 As one of the oldest hackserspaces in the world c-base has loots of expierences givening hackertons.  
@@ -38,14 +38,14 @@ http://bergie.iki.fi/blog/ingress-table/
 Wiki-Entry
 https://en.wikipedia.org/wiki/C-base
 
-Q> Who do you intend to work with? How will you build your organizing team?
+#### Who do you intend to work with? How will you build your organizing team?
 
-A> So far @letty joined the organizing effort and @ri0t offered his help as c-base key-member. We will organize the event via github issues and wiki: https://github.com/SpcAppsBln
+So far @letty joined the organizing effort and @ri0t offered his help as c-base key-member. We will organize the event via github issues and wiki: https://github.com/SpcAppsBln
 
-Q> Describe your connections with the local developer/technologist/hardware/design communities
+#### Describe your connections with the local developer/technologist/hardware/design communities
 
-A> c-base is as one of the first hackerspaces ever deeply embedded in the local developer community 
+c-base is as one of the first hackerspaces ever deeply embedded in the local developer community 
 
-Q> Local events raise their own resources. Describe your connections with potential sponsors.
+#### Local events raise their own resources. Describe your connections with potential sponsors.
 
-A> We do not need sponsors to run the event - but when speaking to the circle we heard of some options we might try to perhaps have some optional pizza/drinks/stickers and support the c-base 
+We do not need sponsors to run the event - but when speaking to the circle we heard of some options we might try to perhaps have some optional pizza/drinks/stickers and support the c-base 
