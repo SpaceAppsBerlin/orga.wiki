@@ -9,10 +9,9 @@ Germany
 
 https://en.wikipedia.org/wiki/C-base
 
-it go?) and what you have planned for this year!
+#### Tell us about your prior Space Apps hosting experience (where? when? and how did it go?) and what you have planned for this year!
 
 We don't have any prior experiences hosting a Space App challenge.
-
 A> We did not yet host spaceapps and as far as we know Berlin did not yet participate - also a google-search for berlin and spaceappschallenge only surfaces planning for our event and no potential collaborator.
 
 #### What experience do you have leading hackathons or innovation events?
