@@ -10,46 +10,7 @@ A> We did not yet host Spaceapps and as far as we know Berlin did not yet partic
 
 #### What experience do you have leading hackathons or innovation events?
 
-As one of the oldest Hackerspaces in the world, we have loots of expierences hosting hackertons ranging in size and theme. We hosted in Januar this year already a Gnuradio-Hackerton [].
-The spacestation c-base is not only host but also inovator and educator. Our Matelight and Ingress Table is well. We also build maschines for vacuum molding. August 6, 2012 we hold a public screening of the curiosity landing, were a background talk was given prior to the landing.
-Our spacestation also host regular meetups e.q. []
-
-
-Photos Vortrag curiosity landing   
-https://www.flickr.com/photos/bergie/7725260134   
-
-Artikel Frankfuhrter Rundschau    
-http://www.fr-online.de/raumfahrt/curiosity-mars-spannung-vor-der-marslandung,1473248,16791118.html   
-
-GDG Berlin Android    
-https://plus.google.com/102464661817600154044  
-
-Ingress Table  
-http://bergie.iki.fi/blog/ingress-table/  
-
-Wiki-Entry  
-https://en.wikipedia.org/wiki/C-base  
-
-Gnuradio Hackerton  
-https://gnuradio.org/redmine/projects/gnuradio/wiki/Hackfest1601  
-
-Global Android Dev Camp 17.02. – 19.02.2012 
-https://www.youtube.com/watch?v=5ZW8h70KJ_c  
-
-
-Was ist die c-base?  
-https://www.youtube.com/watch?v=NDC7tZv9E6M  
-
-Meetups  
-http://www.meetup.com/berlin-hack-and-tell/   
-http://www.meetup.com/Berlin-Virtual-Reality-Meetup/   
-
-
-multitouch loopArena MTC performance@ c-base with bruda   
-https://www.youtube.com/watch?v=SSZ8e1itk44   
-
-Vacuum molding   
-https://www.youtube.com/watch?v=KcflL6a6t2I  
+c-base hosts a lot of hackathons and innovation events ( this was the c-base when curiosity has landed: https://www.flickr.com/photos/bergie/7725260134 - here an article from a big german newspaper about it: http://www.fr-online.de/raumfahrt/curiosity-mars-spannung-vor-der-marslandung,1473248,16791118.html ) We have the Android Stammtisch ( https://plus.google.com/102464661817600154044 ), Berlin Hack And Tell ( http://www.meetup.com/de-DE/berlin-hack-and-tell ) and other events every month and a lot of irregular events - just google for c-base and hackathon and you will find a lot
 
 #### Who do you intend to work with? How will you build your organizing team?
 
