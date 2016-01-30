@@ -9,15 +9,34 @@ Germany
 
 https://en.wikipedia.org/wiki/C-base
 
-Q> Tell us about your prior Space Apps hosting experience (where? when? and how did it go?) and what you have planned for this year!
+it go?) and what you have planned for this year!
 
-(NOTE: In 2015 a number of Space Apps organizers collaborated with others to host multiple coordinated events across a country or region. If you are a past host and are planning to host multiple events in 2016 as part of a coordinated regional effort, please tell us about your plans for collaboration here. Please keep in mind that each city lead must submit an independent application, even if you will be working together.)
+We don't have any prior experiences hosting a Space App challenge.
 
 A> We did not yet host spaceapps and as far as we know Berlin did not yet participate - also a google-search for berlin and spaceappschallenge only surfaces planning for our event and no potential collaborator.
 
-Q> What experience do you have leading hackathons or innovation events?
+## What experience do you have leading hackathons or innovation events?
 
-A> c-base hosted a lot of hackathons and innovation events 
+We are hosting hackerthons all the time.
+As one of the oldest hackserspaces in the world c-base has loots of expierences givening hackertons.  
+
+Our spacestation host regular meetups e.q. 
+
+
+Photos Vortrag curiosity landing
+https://www.flickr.com/photos/bergie/7725260134
+
+Artikel Frankfuhrter Rundschau
+http://www.fr-online.de/raumfahrt/curiosity-mars-spannung-vor-der-marslandung,1473248,16791118.html
+
+GDG Berlin Android
+https://plus.google.com/102464661817600154044
+
+Ingress Table
+http://bergie.iki.fi/blog/ingress-table/
+
+Wiki-Entry
+https://en.wikipedia.org/wiki/C-base
 
 Q> Who do you intend to work with? How will you build your organizing team?
 
